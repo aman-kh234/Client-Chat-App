@@ -35,13 +35,13 @@ const Signup = () => {
       const data = response.json();
       if (response.ok) {
         setSuccess(true);
-        console.log("login successful", data);
+        console.log("signup successful", data);
       } else {
         setSuccess(false);
-        setError(data.message || "Login Failed!!!");
+        setError(data.message || "signup Failed!!!");
       }
     } catch (error) {
-      setError("Login failed");
+      setError("signup failed");
       setSuccess(false);
       console.log(error);
     } finally {
@@ -128,7 +128,7 @@ const Signup = () => {
         </form>
       </div>
       {error && <p>{error}</p>}
-      {success && <p>Login Successful</p>}
+      {success && <p>Account created Successfully!</p>}
       <p className="text-blue-600">Already have an account?</p>
       <p>
         {" "}
